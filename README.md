@@ -1,5 +1,5 @@
 # Doge-Pine
-i3-gaps config made by *icebox*.<br />
+i3-gaps config made by *beanie*.<br />
 spotify support seems unnecasary, for me it's the best part
 <br /><br />
 # required software:
