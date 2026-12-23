@@ -7,7 +7,7 @@ running ./connect.sh in /home/user allows you to connect to wifi without having 
 NOTE: Systemd is used to make the power-menu work, if installed on an openrc or runnit system that won't work but everything else will
 
 <br /><br />
-# required software:
+# required packages:
 i3-gaps<br />
 polybar<br />
 feh<br />
