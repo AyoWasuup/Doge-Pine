@@ -17,7 +17,7 @@ Hack Nerd font 10 (it works in some terminals by default but if it's not install
 <br /><br />
 # install process
 install this repo for rofi themes: https://github.com/adi1090x/rofi/tree/master<br />
-make the type 6 launcher file in .config/rofi use style 10<br />
+make the type 6 launcher file in .config/rofi use style 10 (read the linked repo for a better explination)<br />
 install the Doge-Pine repo<br />
 clone the installed files from doge-pine into your /home/user directory<br />
 <br /><br />
