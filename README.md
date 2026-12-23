@@ -1,6 +1,9 @@
 # Doge-Pine
 i3-gaps config made by *beanie*.<br />
 spotify support seems unnecasary, for me it's the best part
+
+NOTE: Systemd is used to make the power-menu work, if installed on an openrc or runnit system that won't work but everything else will 
+
 <br /><br />
 # required software:
 i3-gaps<br />
