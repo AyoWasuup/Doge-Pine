@@ -1,6 +1,7 @@
 # Doge-Pine
 i3-gaps config made by *beanie*.<br />
 spotify support seems unnecasary, for me it's the best part
+
 running ./connect.sh in /home/user allows you to connect to wifi without having to install another package or a gui app
 
 NOTE: Systemd is used to make the power-menu work, if installed on an openrc or runnit system that won't work but everything else will
