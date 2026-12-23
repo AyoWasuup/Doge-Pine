@@ -216,14 +216,14 @@ gaps outer 20
 # enable vsync
 exec --no-startup-id picom --config ~/.config/compton.conf -b
 
-# set background
+# set background, change everything after --bg-scale if you want to get rid of the doge moon
 exec --no-startup-id feh --bg-scale /home/felix/Downloads/doge.png
 
 # configure borders
 for_window [all] border normal 1
 
-# lower the brightness on startup
+# lower the brightness on startup, also change this if you want
 exec --no-startup-id xrandr --output eDP --brightness 0.8
 
-# take a screenshot
+# take a screenshot, the only reason you need gimp for this
 bindsym Ctrl+Print exec scrot -e 'mv $f /tmp/ && gimp /tmp/$f'
